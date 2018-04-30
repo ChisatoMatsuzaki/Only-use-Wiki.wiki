@@ -267,7 +267,7 @@ fileprivate func photoAuthorization() {
 ### <a name="openPhotoLibrary">フォトライブラリ起動
 
 ```swift
-#import Photos
+import Photos
 
 fileprivate func openPhotoLibrary() {
     if UIImagePickerController.isSourceTypeAvailable(UIImagePickerControllerSourceType.photoLibrary) {
@@ -282,7 +282,7 @@ fileprivate func openPhotoLibrary() {
 ### <a name="selectPhoto">フォトライブラリから写真を選択された
 
 ```swift
-#import Photos
+import Photos
 
 extension ViewController: UINavigationControllerDelegate {
 }
@@ -314,7 +314,7 @@ extension ViewController: UIImagePickerControllerDelegate {
 ### <a name="searchAlbum">アルバム検索
 
 ```swift
-#import Photos
+import Photos
 
 fileprivate func searchPhotoAlbum(title: String) -> PHAssetCollection? {
     var assetAlbum: PHAssetCollection?
@@ -334,7 +334,7 @@ fileprivate func searchPhotoAlbum(title: String) -> PHAssetCollection? {
 ### <a name="createAlbum">アルバム作成
 
 ```swift
-#import Photos
+import Photos
 
 do {
     try PHPhotoLibrary.shared().performChangesAndWait {
@@ -348,7 +348,7 @@ do {
 ### <a name="savePhotoAlbum">ドキュメントに保存されている画像ファイルをアルバムに登録
 
 ```swift
-# import Photos
+import Photos
 
 guard let fileURL = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first?.appendingPathComponent("temp.png")
 
@@ -367,7 +367,7 @@ do {
 ### <a name="savePhoto">ドキュメントに保存されている画像ファイルをカメラロールに登録
 
 ```swift
-# import Photos
+import Photos
 
 guard let fileURL = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first?.appendingPathComponent("temp.png")
 

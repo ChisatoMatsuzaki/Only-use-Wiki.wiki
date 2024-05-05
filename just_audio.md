@@ -84,6 +84,6 @@ Web版はChromeとSafari（他は調べてない）のポリシー変更によ�
 
 自動再生ポリシー変更については下記リンクを参照してね。
 
-[Auto-Play Policy Changes for macOS](https://webkit.org/blog/7734/auto-play-policy-changes-for-macos/)]
+[Auto-Play Policy Changes for macOS](https://webkit.org/blog/7734/auto-play-policy-changes-for-macos/)
 
-[Autoplay policy in Chrome - Chrome Developers](https://developers.google.com/web/updates/2017/09/autoplay-policy-changes)]
+[Autoplay policy in Chrome - Chrome Developers](https://developers.google.com/web/updates/2017/09/autoplay-policy-changes)
